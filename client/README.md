@@ -5,6 +5,7 @@
 Link to this [GitHub repo](https://github.com/selina-syf/web-app-assignment1)
 
 To test locally, run:
+
 ```bash
 npm run dev
 ```

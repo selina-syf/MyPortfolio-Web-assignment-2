@@ -35,6 +35,14 @@ const requireSignin = expressjwt({
   userProperty: "auth",
 });
 const hasAuthorization = (req, res, next) => {
+  console.log(
+    "profile:",
+    req.profile,
+    "auth:",
+    req.auth,
+    "auth id:",
+    req.auth._id,
+  );
   const authorized = req.profile && req.auth && req.profile._id == req.auth._id;
   if (!authorized) {
     return res.status(403).json({

@@ -22,8 +22,6 @@ export default function ControlledComponent() {
       </label>
       <p className="controlled__password">Password: {inputValue}</p>
       <button type="submit">Submit</button>
-      
-
     </form>
   );
 }

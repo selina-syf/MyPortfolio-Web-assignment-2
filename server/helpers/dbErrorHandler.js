@@ -21,7 +21,7 @@ const getUniqueErrorMessage = (err) => {
   try {
     let fieldName = err.message.substring(
       err.message.lastIndexOf(".$") + 2,
-      err.message.lastIndexOf("_1")
+      err.message.lastIndexOf("_1"),
     );
     output =
       fieldName.charAt(0).toUpperCase() +

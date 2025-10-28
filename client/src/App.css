@@ -55,9 +55,9 @@
 }
 
 .title {
-    font-weight: bold;
-    font-size: large;
-    text-decoration: underline;
+  font-weight: bold;
+  font-size: large;
+  text-decoration: underline;
 }
 
 .section {
@@ -65,5 +65,5 @@
 }
 
 .content {
-    margin-bottom: 30px;
+  margin-bottom: 30px;
 }
